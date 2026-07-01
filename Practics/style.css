@@ -1,0 +1,63 @@
+.table_head{
+    font-weight: 600;
+    background-color: #e79e38;
+    text-align: center;
+}
+
+table {
+    
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid #000;
+}
+
+th, td {
+    padding: 8px 12px;
+    text-align: left;
+}
+
+tbody{
+    background-color: #e5ea61;
+
+}
+
+.fbody{
+    background-color: #b86eea;
+    display: flex;
+    align-items: center;
+
+}
+ .box{
+    background-color: #fff;
+    padding: 10px 15px;
+    border-radius: 15%;
+    width:600px; margin: auto;
+ }
+
+ form{
+    display: flex;
+    flex-direction: column;
+ }
+  
+ input{
+    padding: 5px 10px;
+    border-radius: 10%;
+    margin: 10px;
+    width: 450px;
+ }
+  
+ h2{
+    text-align: centers;
+ }
+
+ form a{
+text-decoration: none;
+background-color: #4d075f;
+color: #fff;
+padding: 12px ;
+border-radius: 10%;
+text-align: center;
+width: 200px;
+ }
